@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GenealogyTests/GenealogyTests.csproj" Id="8f09877b-da48-483e-8afc-32486746cbf5" />
+  <Project Path="GenealogyTree/GenealogyTree.csproj" />
+</Solution>
